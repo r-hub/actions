@@ -1,4 +1,4 @@
-# Development version
+# `v1.8.2` (2026-11-30)
 
 * The BSD actions now default to the latest releases that vmactions
   supports: FreeBSD 15.1, NetBSD 11.0, OpenBSD 7.9 and DragonFlyBSD 6.4.2.
