@@ -1,8 +1,11 @@
 #! /bin/bash
 
-# Use XCode 26.6 ------------------------------------------------
+# Use XCode 27.2 ------------------------------------------------
+# CRAN's M1-SAN uses the macOS 27 SDK, its libc++ 22 reports UBSan
+# errors (e.g. empty std::copy to DATAPTR() of zero-length vectors)
+# that the libc++ 21 of the macOS 26 SDK does not.
 sudo rm -f /Applications/Xcode.app
-sudo ln -sfF /Applications/Xcode_26.6.app /Applications/Xcode.app
+sudo ln -sfF /Applications/Xcode_27.2.app /Applications/Xcode.app
 sudo xcode-select -s /Applications/Xcode.app
 
 # Compile with sanitizers ---------------------------------------

@@ -1,3 +1,9 @@
+# Development version
+
+* The `m1-san` platform now runs on the `xcode-27` runner (macOS 27)
+  and uses Xcode 27.2 with the macOS 27.2 SDK, to match CRAN's M1-SAN
+  machine (#47).
+
 # `v1.8.2` (2026-11-30)
 
 * The BSD actions now default to the latest releases that vmactions
