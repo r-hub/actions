@@ -29,6 +29,9 @@ head -1 ${R} >> /tmp/R
 cat >> /tmp/R <<EOF
 export DYLD_FORCE_FLAT_NAMESPACE=1
 export DYLD_INSERT_LIBRARIES=${CLANG_RES}/lib/darwin/libclang_rt.asan_osx_dynamic.dylib
+# Same as CRAN's M1-SAN setup
+export MallocNanoZone=0
+export UBSAN_OPTIONS="\${UBSAN_OPTIONS:-print_stacktrace=1}"
 EOF
 cat ${R} >> /tmp/R
 chmod +x /tmp/R

@@ -2,7 +2,9 @@
 
 * The `m1-san` platform now runs on the `xcode-27` runner (macOS 27)
   and uses Xcode 27.2 with the macOS 27.2 SDK, to match CRAN's M1-SAN
-  machine (#47).
+  machine. It also sets  `MallocNanoZone=0` and
+  `UBSAN_OPTIONS=print_stacktrace=1`, so UBSan reports include a stack
+  trace (#47).
 
 # `v1.8.2` (2026-11-30)
 
