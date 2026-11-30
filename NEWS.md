@@ -1,4 +1,4 @@
-# Development version
+# `v1.8.3` (2026-11-30)
 
 * The `m1-san` platform now runs on the `xcode-27` runner (macOS 27)
   and uses Xcode 27.2 with the macOS 27.2 SDK, to match CRAN's M1-SAN
